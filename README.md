@@ -1,2 +1,2 @@
-# registration-
+# registration
 SOS HGS Hawassa student registration
